@@ -6,7 +6,7 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 /**
- * Spring Boot 2.7.18 + Solon AI 4.0.6 传统 RAG 示例入口（父子分段模式）
+ * Spring Boot 2.7.18 + Solon AI 4.2.0 传统 RAG 示例入口（父子分段模式）
  * <p>
  * 链路：文档加载（DocumentLoader）→ 父块切分（存 MySQL kb_chunk）
  * → 子块切分（存 Milvus，独立字段 parent_id 关联父块）

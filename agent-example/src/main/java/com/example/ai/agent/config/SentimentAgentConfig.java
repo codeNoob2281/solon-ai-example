@@ -17,7 +17,7 @@ import java.util.List;
 /**
  * 评论情感分析 SimpleAgent 装配
  * <p>
- * SimpleAgent（solon-ai-agent 4.1.0，@Preview API）：单次直接响应的简单智能体，
+ * SimpleAgent（solon-ai-agent 4.2.0，@Preview API）：单次直接响应的简单智能体，
  * 具备指令增强（角色 + 指令 → SystemPrompt）、历史窗口管理、自动重试、
  * JSON 输出 Schema 强制约束等特性。
  * <ul>

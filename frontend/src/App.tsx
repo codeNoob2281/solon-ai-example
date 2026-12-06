@@ -219,7 +219,7 @@ export default function App() {
             style={{ borderInlineEnd: 'none' }}
           />
           <div className="sidebar-foot">
-            {!collapsed && <span className="sidebar-foot-text">solon-ai 4.1.0 · RAG × Agent</span>}
+            {!collapsed && <span className="sidebar-foot-text">solon-ai 4.2.0 · RAG × Agent</span>}
             <Button
               type="text"
               size="small"

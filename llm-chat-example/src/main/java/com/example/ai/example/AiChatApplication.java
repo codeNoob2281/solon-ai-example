@@ -5,7 +5,7 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 /**
- * Spring Boot 2.7.18 + Solon AI 4.0.6 对话示例入口
+ * Spring Boot 2.7.18 + Solon AI 4.2.0 对话示例入口
  * 启动前从项目根目录 .env 文件加载环境变量
  */
 @SpringBootApplication

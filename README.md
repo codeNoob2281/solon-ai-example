@@ -21,7 +21,7 @@ python scripts/sync_env.py --check     # 只检查是否已同步（不一致时
 ## 技术栈
 
 - **Spring Boot**: 2.7.18
-- **Solon AI**: 4.0.6 (`solon-ai-core` + `solon-ai-dialect-openai`)
+- **Solon AI**: 4.2.0 (`solon-ai-core` + `solon-ai-dialect-openai`)
 - **Java**: 8
 - **OpenAI 协议**: 兼容 `/v1/chat/completions`
 
@@ -204,7 +204,7 @@ SSE 事件说明：
 - `done`: 流结束
 - `error`: 调用出错
 
-流式原理：`ChatService.stream()` 返回 Solon AI 4.1 的 `Flux<ChatEvent>`（Reactor），控制器将 `THINKING_DELTA` 投影为 `thinking` 事件、`TEXT_DELTA` 投影为 `message` 事件后，通过 Spring MVC 的 `SseEmitter` 推送给客户端，无需引入 WebFlux。
+流式原理：`ChatService.stream()` 返回 Solon AI 4.2 的 `Flux<ChatEvent>`（Reactor），控制器将 `THINKING_DELTA` 投影为 `thinking` 事件、`TEXT_DELTA` 投影为 `message` 事件后，通过 Spring MVC 的 `SseEmitter` 推送给客户端，无需引入 WebFlux。
 
 ### 音频理解（识别动物叫声）
 
